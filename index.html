@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>মিরিঞ্জা অভিযান</title>
+<meta name="claude:search" content="A Bangla cartoon adventure itinerary for a Mirinja Valley winter trip. Scroll through timed stops, tick them off, and see the budget and packing list.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;800&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light;--bg:#dff3f7;--card:#fff;--ink:#17324d;--hill:#2f9e6e;--sun:#ffb627;--pop:#e84a5f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f2236;--card:#1a3350;--ink:#eaf4ff;--hill:#3fbf88}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f2236;--card:#1a3350;--ink:#eaf4ff;--hill:#3fbf88}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 'Hind Siliguri',sans-serif}
+h1,h2,h3{font-family:'Baloo Da 2',sans-serif;line-height:1.3;margin:0}
+header{text-align:center;padding:36px 16px 0}
+h1{font-size:clamp(2.4rem,11vw,4.5rem)}
+svg{display:block;width:100%;max-width:640px;margin:auto}
+.bus{animation:drive 7s ease-in-out infinite alternate}
+@keyframes drive{to{transform:translateX(230px)}}
+main{max-width:600px;margin:auto;padding:0 16px 40px}
+#bar{position:sticky;top:env(safe-area-inset-top,0);z-index:2;background:var(--bg);padding:8px 0;font-weight:600}
+progress{width:100%;height:12px;accent-color:var(--pop)}
+h2{font-size:1.7rem;margin:30px 0 12px}
+.trail{border-left:5px dashed var(--hill);margin-left:20px;padding-left:30px}
+.stop{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:12px 14px;margin-bottom:18px;cursor:pointer;box-shadow:4px 5px 0 var(--hill)}
+.stop i{position:absolute;left:-55px;top:14px;width:42px;height:42px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);display:grid;place-items:center;font-style:normal;font-size:20px}
+.stop b{display:block;font:800 1.2rem 'Baloo Da 2',sans-serif}
+.stop small{font-weight:600;font-size:.95rem}
+.stop em{display:block;font-style:normal;color:var(--pop);font-weight:600}
+.stop em::after{content:"☐ টিক দিন"}
+.stop[aria-pressed=true]{background:color-mix(in srgb,var(--hill) 28%,var(--card))}
+.stop[aria-pressed=true] em::after{content:"✅ টিক দেওয়া হয়েছে"}
+.box{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:14px}
+table{width:100%;border-collapse:collapse}td{padding:3px 0;border-bottom:1px dashed}td+td{text-align:right}
+label{display:block;padding:4px 0}
+button:focus-visible{outline:4px solid var(--pop)}
+@media(prefers-reduced-motion:reduce){.bus{animation:none}}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+body{background:#101a44}
+header{min-height:92vh;color:#fff;text-shadow:0 2px 8px #000}
+h2{color:#fff;text-shadow:0 2px 8px #000}main>p{color:#fff;text-shadow:0 1px 4px #000}
+#cd{font:800 1.5rem 'Baloo Da 2';margin:8px}
+#party{font:800 1.2rem 'Baloo Da 2';background:var(--sun);color:#17324d;border:3px solid #17324d;border-radius:30px;padding:8px 22px}
+.stop,.box{background:color-mix(in srgb,var(--card) 90%,transparent)}
+.stop{transition:transform .5s}.stop.off{transform:translateX(60px) rotate(3deg) scale(.92)}
+#bar{border-radius:12px;padding:8px 12px}a{color:var(--pop)}
+.fx{position:fixed;top:-20px;z-index:9;pointer-events:none;animation:fall 2.8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.stop span{display:block;margin-top:8px;padding-top:8px;border-top:1px solid #8886;font-size:.95rem}
+.stop,.box{border:1px solid #fff5;box-shadow:0 8px 24px #0006;backdrop-filter:blur(8px);background:color-mix(in srgb,var(--card) 84%,transparent)}
+.see,#back{font:600 1rem 'Hind Siliguri';padding:6px 16px;border-radius:20px;border:0;background:var(--sun);color:#17324d;cursor:pointer;margin-top:8px}
+.who{display:block}#back{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:12px;z-index:8}#back[hidden]{display:none}
+.viz main,.viz header{visibility:hidden}input{font:inherit;width:100%;padding:4px 8px}
+section{margin-bottom:45vh}
+#pack{text-align:center}#pack span{display:inline-block;font-size:90px}#pack b{display:block}
+.item{font:600 1rem 'Hind Siliguri';margin:4px;padding:8px 12px;border-radius:20px;border:2px solid var(--hill);background:var(--card);color:var(--ink)}
+.item[aria-pressed=true]{background:var(--hill);color:#fff}
+.fly{position:fixed;z-index:10;font-size:32px;pointer-events:none}
+.stop em{padding:6px 0}
+section{margin-bottom:20vh}.trail .stop{margin-bottom:65vh}.trail h2,section>h2{scroll-margin-top:60px}
+.trail{border:0;margin:0;padding:0}.hold{height:220vh}
+.trail .stop{position:sticky;top:40vh;margin:0;max-height:58vh;overflow:auto;font-size:19px;transform:none}
+.stop i{position:static;float:right}.stop b{font-size:1.55rem}.stop small{font-size:1.1rem}
+dl{margin:8px 0}dt{font-weight:600;color:var(--pop);font-size:1rem}dd{margin:0 0 6px;font-size:1.2rem;font-weight:600;line-height:1.5}
+.hold{height:130vh}.trail .stop{top:34vh;max-height:none;overflow:visible;font-size:17px;padding:10px 14px}
+dd{font-size:1.1rem;margin:0 0 3px;line-height:1.4}dt{font-size:.9rem;line-height:1.3}dl{margin:4px 0}.stop b{font-size:1.35rem}
+.trail .stop{top:58vh;top:58svh;max-height:41vh;max-height:41svh;overflow-y:auto;font-size:15px;padding:8px 12px;background:color-mix(in srgb,var(--card) 80%,transparent)}
+.stop b{font-size:1.15rem}.stop small{font-size:.95rem}.stop i{width:32px;height:32px;font-size:17px}
+dl{display:grid;grid-template-columns:1.6em 1fr;margin:2px 0}dt{font-size:0;width:1.6em;overflow:hidden;white-space:nowrap}dt::first-letter{font-size:1rem}dd{font-size:1rem;margin:0;line-height:1.45}
+.stop em{display:inline-block;padding:4px 10px 4px 0}.see{margin-top:2px;padding:3px 12px}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<header data-x="0" data-sky="#1b2a5c"><h1>🎉 মিরিঞ্জা অভিযান 🎉</h1><p>মেঘ, পাহাড় আর নদী। ৬ জন, ২৩–২৬ ডিসেম্বর</p><div id="cd"></div><button id="party">🎊 সেলিব্রেট করো</button><p>নিচে স্ক্রল করুন ⬇️</p></header>
+<main>
+<section data-x="0" data-sky="#16264f"><h2>🎒 ব্যাগ গোছানো</h2>
+<div class="box" id="bag"></div>
+</section>
+<div class="box" id="me"><label>আপনার নাম <input id="nm" maxlength="20"></label><small id="net"></small></div>
+<div id="bar"><span id="count"></span><progress id="pg" value="0"></progress></div>
+<div id="list"></div>
+<section data-x="120" data-sky="#3a2d6b">
+<h2>🗺️ জায়গাটা চিনে নিন</h2><div class="box">মিরিঞ্জা ভ্যালি বান্দরবানের লামা উপজেলায়। পাহাড়চূড়া থেকে মেঘ, সূর্যোদয়-সূর্যাস্ত আর মাতামুহুরী নদী দেখা যায়।</div>
+<h2>🛣️ যাওয়ার পথ</h2><div class="box">ঢাকা ➜ কক্সবাজারগামী বাস ➜ চকরিয়া ➜ সিএনজি বা জিপ ➜ মিরিঞ্জা। ফেরার পথ এর উল্টো।</div>
+<h2>💡 আরও জেনে রাখুন</h2><div class="box">পাহাড়ে মোবাইল নেটওয়ার্ক দুর্বল হতে পারে, তাই বাসায় রিসোর্টের নম্বর দিয়ে যান। ATM বা বিকাশের ভরসায় না থেকে নগদ নিন। ছুটির দিনে খাবার ও গাড়ি আগে বলে রাখুন। জরুরি নম্বর: ৯৯৯।</div>
+<h2>📞 রিসোর্ট</h2><div class="box">মিরিঞ্জা ইকো রিসোর্ট<br><a href="tel:+8801819015779">+880 1819-015779</a><br>ফোনে জানুন: ভাড়া, খাবার, বিদ্যুৎ, ওয়াশরুম, চেক-ইনের সময়, গাড়ি কতদূর যায়, অগ্রিম ফেরতের নিয়ম।</div>
+<h2>❄️ শীতের টিপস</h2><div class="box">রাত ও ভোরে ঠান্ডা লাগে, তাই স্তরে স্তরে কাপড় পরুন। কুয়াশায় ভেজা পথ পিচ্ছিল হতে পারে। বাসে চাদর রাখুন।</div>
+<h2>🎲 গ্রুপ গেম</h2><div class="box">কিলার ডিটেকটিভ, ট্রুথ অর ডেয়ার, গানের লড়াই, সেরা ছবি প্রতিযোগিতা (হারলে চা খাওয়াবে ☕)।</div>
+<h2>🛡️ নিরাপত্তা</h2><div class="box">রাতে একা বের হবেন না। খাদের কিনারে সেলফি নয়। নৌকায় লাইফ জ্যাকেট। পলিথিন ও বোতল ফেলে আসবেন না। স্থানীয়দের অনুমতি ছাড়া ছবি তুলবেন না।</div>
+</section>
+<h2>💰 খরচের হিসাব</h2>
+<div class="box"><table>
+<tr><td>বাস, যাওয়া-আসা</td><td>২,০০০</td></tr>
+<tr><td>লোকাল গাড়ি</td><td>১,০০০</td></tr>
+<tr><td>রুম (প্রতি রাত ২,৫০০ ধরে)</td><td>২,৫০০</td></tr>
+<tr><td>খাবার</td><td>২,৫০০</td></tr>
+<tr><td>নৌকা</td><td>২০০</td></tr>
+<tr><td>অন্যান্য</td><td>৫০০</td></tr>
+<tr><td><b>জনপ্রতি (আনুমানিক)</b></td><td><b>৮,৭০০</b></td></tr>
+<tr><td><b>৬ জনে মোট</b></td><td><b>৫২,২০০</b></td></tr>
+</table></div>
+<p></p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const days=[["২৩ ডিসেম্বর, বুধবার (রাতে যাত্রা)", [["🛺", "সন্ধ্যা ৭টা", "বাসা থেকে রিকশায় গাবতলী", [["🛣️ কোথা থেকে কোথায়", "যার যার বাসা ➜ গাবতলী বাসস্ট্যান্ড"], ["🧭 কীভাবে", "রিকশা, যে যার মতো"], ["💵 জনপ্রতি খরচ", "যার যার ভাড়া, বাজেটের বাইরে"], ["📝 মনে রাখুন", "টিকিটে কাউন্টার গাবতলীতেই কিনা মিলিয়ে নিন"]]], ["🧍", "রাত ৮:৩০", "বাস কাউন্টারে সবাই একসাথে", [["🛣️ কোথা থেকে কোথায়", "গাবতলী বাস কাউন্টার"], ["🧭 কীভাবে", "সবাই জড়ো হয়ে বাসে ওঠা"], ["💵 জনপ্রতি খরচ", "যার যার ভাড়া, বাজেটের বাইরে"], ["📝 মনে রাখুন", "টিকিট ও NID সাথে রাখুন"]]], ["🚌", "রাত ৯–১০টা", "নন-এসি বাসে ৬ জন", [["🛣️ কোথা থেকে কোথায়", "ঢাকা ➜ কুমিল্লা ➜ চট্টগ্রাম ➜ চকরিয়া"], ["🧭 কীভাবে", "কক্সবাজারগামী নন-এসি বাস, আনুমানিক ৮–১০ ঘণ্টা বা বেশি"], ["💵 জনপ্রতি খরচ", "১,০০০ টাকা (আসা-যাওয়া মোট ২,০০০)"], ["📝 মনে রাখুন", "পথের নাস্তা ২০০ টাকা, খাবার বাজেট থেকে"]]]]], ["২৪ ডিসেম্বর, বৃহস্পতিবার", [["🍳", "সকাল", "সকালের নাস্তা", [["📍 কোথায়", "চকরিয়া বাস স্টপের হোটেল"], ["🍽️ কী খাবো", "পরোটা, ডিম, ভাজি, চা"], ["💵 জনপ্রতি খরচ", "প্রায় ১৫০ টাকা"], ["📝 মনে রাখুন", "নেমেই ফ্রেশ হয়ে নিন"]]], ["🛻", "নাস্তার পর", "মিরিঞ্জার পথে", [["🛣️ কোথা থেকে কোথায়", "চকরিয়া ➜ লামা সড়ক ➜ মিরিঞ্জা"], ["🧭 কীভাবে", "রিজার্ভ জিপ বা সিএনজি"], ["💵 জনপ্রতি খরচ", "প্রায় ৩০০ টাকা"], ["📝 মনে রাখুন", "ওঠার আগে দরদাম করুন"]]], ["🏕️", "দুপুরের আগে", "চেক-ইন ও বিশ্রাম", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🎯 কী করবো", "ফ্রেশ হওয়া, বিশ্রাম"], ["💵 জনপ্রতি খরচ", "রুম ২ রাতে ২,৫০০ টাকা"], ["📝 মনে রাখুন", "২টি কাপল রুম, ১টি টুইন"]]], ["🍛", "দুপুর ২টা", "দুপুরের খাবার", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🍽️ কী খাবো", "ভাত, মুরগি, ডাল, ভর্তা"], ["💵 জনপ্রতি খরচ", "প্রায় ৩০০ টাকা"], ["📝 মনে রাখুন", "আগে অর্ডার দিন"]]], ["🌄", "বিকেল ৪টা", "ভিউ পয়েন্টে সূর্যাস্ত", [["📍 কোথায়", "রিসোর্টের আশপাশের চূড়া"], ["🎯 কী করবো", "হেঁটে ওঠা, ছবি, কাপল ফটোশুট"], ["💵 জনপ্রতি খরচ", "ফ্রি হওয়ার কথা"], ["📝 মনে রাখুন", "খাদের কিনারে যাবেন না"]]], ["🔥", "রাত ৮টা", "BBQ পার্টি", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🍽️ কী খাবো", "চিকেন BBQ, পরোটা, সালাদ, ড্রিংকস"], ["💵 জনপ্রতি খরচ", "প্রায় ৬০০ টাকা"], ["📝 মনে রাখুন", "দুপুরেই অর্ডার দিন"]]], ["🎸", "রাত ১০টা", "গান, আড্ডা ও পাগলামি", [["📍 কোথায়", "রিসোর্ট প্রাঙ্গণ"], ["🎯 কী করবো", "গান, নাচ, কিলার গেম"], ["💵 জনপ্রতি খরচ", "ফ্রি"], ["📝 মনে রাখুন", "অন্যদের ঘুমের খেয়াল রাখুন"]]]]], ["২৫ ডিসেম্বর, শুক্রবার", [["☁️", "ভোর ৬টা", "মেঘ ও সূর্যোদয়", [["📍 কোথায়", "ভিউ পয়েন্ট"], ["🎯 কী করবো", "হেঁটে গিয়ে সূর্যোদয় দেখা"], ["💵 জনপ্রতি খরচ", "ফ্রি হওয়ার কথা"], ["📝 মনে রাখুন", "মোটা কাপড় ও টর্চ"]]], ["🥞", "সকাল ৮টা", "সকালের নাস্তা", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🍽️ কী খাবো", "খিচুড়ি, ডিম, চা"], ["💵 জনপ্রতি খরচ", "প্রায় ১৫০ টাকা"], ["📝 মনে রাখুন", "১০টার আগে তৈরি হন"]]], ["🛶", "১০টা–২টা", "মাতামুহুরীতে নৌকা ভ্রমণ", [["🛣️ কোথা থেকে কোথায়", "মিরিঞ্জা ➜ লামা বাজার ঘাট ➜ নদী"], ["🧭 কীভাবে", "গাড়িতে ঘাট, তারপর রিজার্ভ নৌকা"], ["💵 জনপ্রতি খরচ", "নৌকা ২০০ + গাড়ি যাওয়া-আসা ৪০০ টাকা"], ["📝 মনে রাখুন", "লাইফ জ্যাকেট পরুন"]]], ["🍲", "দুপুর ২টা", "দুপুরের খাবার", [["📍 কোথায়", "লামা বাজার"], ["🍽️ কী খাবো", "ভাত, নদীর মাছ, ডাল"], ["💵 জনপ্রতি খরচ", "প্রায় ৩০০ টাকা"], ["📝 মনে রাখুন", "মাছ থাকবে কিনা জেনে নিন"]]], ["🍊", "বিকেল", "লামা বাজার ঘোরা", [["📍 কোথায়", "লামা বাজার"], ["🎯 কী করবো", "পাহাড়ি ফল কেনা, তারপর রিসোর্টে ফেরা"], ["💵 জনপ্রতি খরচ", "কেনাকাটা নিজের খরচে"], ["📝 মনে রাখুন", "সন্ধ্যার আগে ফিরুন"]]], ["✨", "রাত", "ক্যাম্পফায়ার ও রাতের খাবার", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🎯 কী করবো", "আগুন ঘিরে আড্ডা, ভাত বা খিচুড়ি"], ["💵 জনপ্রতি খরচ", "খাবার ৩৫০ + অন্যান্য ৩০০ টাকা"], ["📝 মনে রাখুন", "রিসোর্টের অনুমতি নিন"]]]]], ["২৬ ডিসেম্বর, শনিবার (ফেরা)", [["🥞", "সকাল ৮টা", "শেষ সকালের নাস্তা", [["📍 কোথায়", "মিরিঞ্জা ইকো রিসোর্ট"], ["🍽️ কী খাবো", "পরোটা, ডিম, চা"], ["💵 জনপ্রতি খরচ", "প্রায় ১৫০ টাকা"], ["📝 মনে রাখুন", "ব্যাগ গুছিয়ে ফেলুন"]]], ["🧳", "সকাল ১০টা", "চেক-আউট", [["🛣️ কোথা থেকে কোথায়", "মিরিঞ্জা ➜ চকরিয়া"], ["🧭 কীভাবে", "জিপ বা সিএনজি"], ["💵 জনপ্রতি খরচ", "প্রায় ৩০০ টাকা"], ["📝 মনে রাখুন", "বিল মিটিয়ে রুম দেখে নিন"]]], ["🍛", "দুপুরের আগে", "দুপুরের খাবার", [["📍 কোথায়", "চকরিয়া"], ["🍽️ কী খাবো", "ভাত বা বিরিয়ানি"], ["💵 জনপ্রতি খরচ", "প্রায় ৩০০ টাকা"], ["📝 মনে রাখুন", "বাস ছাড়ার আগেই খান"]]], ["🏠", "দুপুর", "ঢাকার বাস", [["🛣️ কোথা থেকে কোথায়", "চকরিয়া ➜ চট্টগ্রাম ➜ কুমিল্লা ➜ ঢাকা"], ["🧭 কীভাবে", "দিনের নন-এসি বাস, রাতে পৌঁছাবেন"], ["💵 জনপ্রতি খরচ", "১,০০০ টাকা"], ["📝 মনে রাখুন", "টিকিট আগেই কাটুন"]]]]]];
+let s={};try{s=JSON.parse(localStorage.getItem('mirinja'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('mirinja',JSON.stringify(s))}catch(e){}};
+const bn=n=>n.toLocaleString('bn-BD');
+let n=0;
+list.innerHTML=days.map(([d,x])=>`<section data-x="0" data-sky="#101a44"><h2>${d}</h2><div class="trail">`+x.map(([i,t,title,rows])=>{const k='s'+n++;return `<div class="hold"><div role="button" tabindex="0" class="stop" data-k="${k}" aria-pressed="${!!s[k]}"><i>${i}</i><small>${t}</small><b>${title}</b><dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><em></em><span class="who"></span><button class="see">🔍 3D তে দেখুন</button></div></div>`}).join('')+'</div></section>').join('');
+function upd(){const c=document.querySelectorAll('[aria-pressed=true]').length;pg.max=n;pg.value=c;count.textContent=`অভিযান: ${bn(c)}/${bn(n)} ধাপ`}
+list.onclick=e=>{const b=e.target.closest('.stop');if(!b||!e.target.closest('em'))return;const k=b.dataset.k;s[k]=!s[k];b.setAttribute('aria-pressed',s[k]);save();upd();if(s[k])boom(60);share(k,s[k])};
+list.onkeydown=e=>{if(e.target.matches('.stop')&&(e.key=='Enter'||e.key==' ')){e.preventDefault();e.target.click()}};
+const items=[['🎫','বাসের টিকিট'],['🪪','NID'],['🧥','জ্যাকেট ও মোজা'],['👟','ভালো জুতা'],['🔦','টর্চ'],['🔋','পাওয়ার ব্যাংক'],['💊','ওষুধ'],['💵','নগদ টাকা']];
+const pack=document.createElement('div');pack.id='pack';bag.append(pack);
+const count2=()=>{const k=items.filter((_,i)=>s['b'+i]);pack.innerHTML='<span>🎒</span><b>'+bn(k.length)+'/'+bn(items.length)+'</b><p>'+k.map(x=>x[0]).join(' ')+'</p>'};
+items.forEach(([ic,t],i)=>{const b=document.createElement('button');b.className='item';b.textContent=ic+' '+t;b.setAttribute('aria-pressed',!!s['b'+i]);
+b.onclick=()=>{const on=!s['b'+i];s['b'+i]=on;save();b.setAttribute('aria-pressed',on);if(!on)return count2();
+const a=b.getBoundingClientRect(),z=pack.firstChild.getBoundingClientRect(),f=document.createElement('span');f.textContent=ic;f.className='fly';f.style.left=a.left+'px';f.style.top=a.top+'px';document.body.append(f);
+const dx=z.left-a.left+10,dy=z.top-a.top+10;
+f.animate([{transform:'none'},{transform:`translate(${dx/2}px,${dy/2-90}px) scale(1.8) rotate(180deg)`},{transform:`translate(${dx}px,${dy}px) scale(.4) rotate(360deg)`}],{duration:850,easing:'ease-in-out'}).onfinish=()=>{f.remove();count2();pack.firstChild.animate([{transform:'scale(1)'},{transform:'scale(1.35,.8)'},{transform:'scale(1)'}],350);if(items.every((_,n)=>s['b'+n]))boom(60)}};
+bag.append(b)});count2();
+upd();
+const calm=false;
+function boom(m){if(calm)return;for(let i=0;i<m;i++){const e=document.createElement('span');e.className='fx';e.textContent=['🎊','🎉','✨','🎈','⭐'][i%5];e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()+'s';document.body.append(e);setTimeout(()=>e.remove(),4200)}}
+party.onclick=()=>boom(90);boom(40);
+function tick(){const d=new Date('2026-12-23T21:00:00+06:00')-Date.now();cd.textContent=d>0?`⏳ বাকি ${bn(Math.floor(d/864e5))} দিন ${bn(Math.floor(d/36e5)%24)} ঘণ্টা ${bn(Math.floor(d/6e4)%60)} মিনিট`:'🚌 অভিযান শুরু!'}tick();setInterval(tick,30000);
+const io=new IntersectionObserver(a=>a.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting&&!calm)));
+document.querySelectorAll('.stop').forEach(e=>io.observe(e));
+try{
+const R=new THREE.WebGLRenderer({canvas:c,antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,1.5));R.shadowMap.enabled=true;R.outputEncoding=THREE.sRGBEncoding;
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(50,1,.1,500);S.background=new THREE.Color('#16264f');S.fog=new THREE.Fog(S.background,40,130);
+const hemi=new THREE.HemisphereLight(0xcfe4ff,0x3a4a2a,.7),L=new THREE.DirectionalLight(0xffe2b8,1);L.castShadow=true;L.shadow.mapSize.set(1024,1024);Object.assign(L.shadow.camera,{left:-25,right:25,top:20,bottom:-20});S.add(hemi,L,L.target);
+const r=(a,b)=>a+Math.random()*(b-a),mat=(color,o={})=>new THREE.MeshStandardMaterial({color,roughness:.8,...o});
+const M=(g,m,x,y,z,par=S)=>{const o=new THREE.Mesh(g,typeof m=='number'?mat(m):m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;par.add(o);return o};
+const B=(a,b,d)=>new THREE.BoxGeometry(a,b,d),Y=(a,b,hh,n=16)=>new THREE.CylinderGeometry(a,b,hh,n),E=(pts,d)=>{const s=new THREE.Shape();pts(s);const g=new THREE.ExtrudeGeometry(s,{depth:d,bevelSize:.08,bevelThickness:.08,bevelSegments:3});g.translate(0,0,-d/2);return g};
+const tex=(base,draw,rx,ry)=>{const v=document.createElement('canvas');v.width=v.height=256;const g=v.getContext('2d');g.fillStyle=base;g.fillRect(0,0,256,256);for(let i=0;i<2500;i++){g.fillStyle=`rgba(${i%2?0:255},${i%2?0:255},0,.07)`;g.fillRect(r(0,256),r(0,256),3,3)}draw&&draw(g);const t=new THREE.CanvasTexture(v);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx,ry);return t};
+const wood=mat(0xffffff,{map:tex('#8a5a35',g=>{g.fillStyle='#4a2e1a';for(let x=0;x<256;x+=32)g.fillRect(x,0,3,256)},1,1)}),tin=mat(0xffffff,{metalness:.5,roughness:.45,map:tex('#8d3b32',g=>{g.fillStyle='#0004';for(let x=0;x<256;x+=16)g.fillRect(x,0,5,256)},.5,.5)});
+M(B(320,1,70),mat(0xffffff,{map:tex('#4f7a38',null,50,12)}),60,-.6,-10);
+M(B(320,.1,3.4),mat(0xffffff,{map:tex('#3b3d42',g=>{g.fillStyle='#e8e4d0';g.fillRect(40,122,130,8)},60,1)}),60,0,2);
+[[-24,8,0x2e5d40],[-42,15,0x3d6670],[-62,22,0x6b8ba4]].forEach(([z,amp,col])=>{const g=new THREE.PlaneGeometry(340,22,170,14);g.rotateX(-Math.PI/2);const q=g.attributes.position;for(let i=0;i<q.count;i++){const x=q.getX(i),d=q.getZ(i);q.setY(i,Math.max(0,1-Math.abs(d)/11)*amp*(.65+.25*Math.sin(x*.09+z)+.15*Math.sin(x*.27+d*.4))+Math.random()*.3)}g.computeVertexNormals();M(g,mat(col,{flatShading:true}),60,-.3,z)});
+const leaf=[0x2a5e32,0x356f38,0x47803c].map(x=>mat(x,{flatShading:true})),ico=new THREE.IcosahedronGeometry(1,1),trunk=Y(.1,.18,1.8,6),tm=mat(0x5b4030);
+for(let i=0;i<170;i++){const x=r(-30,150),z=r(-18,-6),k=r(.6,1.2);M(trunk,tm,x,.9*k,z).scale.setScalar(k);for(let j=0;j<3;j++)M(ico,leaf[j],x+r(-.5,.5)*k,(2+j*.4)*k,z+r(-.4,.4)).scale.setScalar(r(.5,.95)*k)}
+const person=(x,y,z,col,par=S)=>{const p=new THREE.Group();p.position.set(x,y,z);par.add(p);M(Y(.16,.24,.7,10),col,0,.75,0,p);M(new THREE.SphereGeometry(.18,12,10),0xc68a63,0,1.3,0,p);M(B(.12,.45,.14),0x222a38,-.1,.2,0,p);M(B(.12,.45,.14),0x222a38,.1,.2,0,p);return p};
+const bus=new THREE.Group();S.add(bus);
+M(E(s=>{s.moveTo(-3,.6);s.lineTo(2.9,.6);s.quadraticCurveTo(3.2,.7,3.15,1.4);s.lineTo(2.9,2.6);s.quadraticCurveTo(2.8,2.95,2.3,2.95);s.lineTo(-2.8,2.95);s.quadraticCurveTo(-3.1,2.9,-3.1,2.5);s.lineTo(-3,.6)},1.8),mat(0xb3202c,{metalness:.4,roughness:.3}),0,0,0,bus);
+const glass=mat(0x1c3346,{metalness:.9,roughness:.1});for(let i=0;i<6;i++)M(B(.72,.75,2),glass,-2.4+i*.85,2.15,0,bus);M(B(.1,1,1.6),glass,3.08,2,0,bus);M(B(6,.18,2.02),0xf2f2f2,0,1.45,0,bus);
+[.6,-.6].forEach(z=>M(B(.1,.18,.3),mat(0xfff2b0,{emissive:0xffdd66}),3.22,1,z,bus));
+M(B(.6,1.7,.1),0x101820,2.2,1.45,.98,bus);
+const wheels=[];[-2,2].forEach(x=>[-.95,.95].forEach(z=>{const w=new THREE.Group();w.position.set(x,.55,z);bus.add(w);M(Y(.55,.55,.35,24),0x141414,0,0,0,w).rotation.x=Math.PI/2;M(Y(.28,.28,.38,8),mat(0xbfc3c8,{metalness:.8,roughness:.3}),0,0,0,w).rotation.x=Math.PI/2;wheels.push(w)}));
+const roof=E(s=>{s.moveTo(-2.1,0);s.lineTo(0,1.3);s.lineTo(2.1,0)},2.8);
+[[34,-3],[40,-4.5],[46,-3]].forEach(([x,z])=>{[-1.4,1.4].forEach(a=>[-.9,.9].forEach(b=>M(Y(.1,.1,1,8),tm,x+a,.5,z+b)));M(B(3.4,.2,2.8),wood,x,1,z);M(B(3,1.8,2.2),wood,x,2,z);M(roof,tin,x,2.9,z);M(B(.7,1.3,.1),0x3a2414,x-.6,1.75,z+1.12);M(B(.7,.6,.1),mat(0xffd98a,{emissive:0xaa7722}),x+.7,2.2,z+1.12)});
+const flames=[0xff5a14,0xff9a1e,0xffd34d].map((col,i)=>M(new THREE.ConeGeometry(.5-i*.13,1.4-i*.25,10),mat(col,{emissive:col}),40,.8,0));[0,1,2].forEach(i=>M(Y(.12,.12,1.4,8),wood,40,.15,0).rotation.set(0,i*2.1,Math.PI/2));
+const fl=new THREE.PointLight(0xff8a30,1.5,12);fl.position.set(40,1.5,0);S.add(fl);
+[[-1.6,.6],[1.6,.4],[.3,-1.4]].forEach(([a,b],i)=>person(40+a,0,b,[0x2d6cdf,0xd1495b,0xe0a100][i]));
+const wg=new THREE.PlaneGeometry(36,8,90,24);wg.rotateX(-Math.PI/2);M(wg,mat(0x2a6b78,{metalness:.6,roughness:.18,flatShading:true}),80,.18,4.4);
+const boat=new THREE.Group();S.add(boat);
+M(E(s=>{s.moveTo(-3,1);s.quadraticCurveTo(-1.8,-.1,0,-.1);s.quadraticCurveTo(1.8,-.1,3,1);s.quadraticCurveTo(1.5,.45,0,.45);s.quadraticCurveTo(-1.5,.45,-3,1)},1.4),wood,0,0,0,boat);
+[0x2d6cdf,0xd1495b,0xe0a100,0x2a9d5b,0x8e5bd0,0xe76f51].forEach((col,i)=>person(-1.5+i*.55,.2,i%2?.3:-.3,col,boat).scale.setScalar(.75));
+person(2.3,.6,0,0x555555,boat);M(Y(.04,.04,3,6),tm,2.6,1,.3,boat).rotation.z=.5;
+const crowd=[0,1,2,3,4,5].map(i=>person(-4+i*.7,0,4.2,[0x2d6cdf,0xd1495b,0xe0a100,0x2a9d5b,0x8e5bd0,0xe76f51][i]));
+const soft=col=>{const v=document.createElement('canvas');v.width=v.height=128;const g=v.getContext('2d'),q=g.createRadialGradient(64,64,0,64,64,64);q.addColorStop(0,col);q.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=q;g.fillRect(0,0,128,128);return new THREE.CanvasTexture(v)};
+const sprite=(map,x,y,z,w,hh,o)=>{const m=new THREE.Sprite(new THREE.SpriteMaterial({map,transparent:true,opacity:o,depthWrite:false}));m.position.set(x,y,z);m.scale.set(w,hh,1);S.add(m);return m};
+const mist=soft('rgba(255,255,255,.9)');for(let i=0;i<100;i++)sprite(mist,r(-30,160),i<50?r(1,4):r(12,22),r(-52,-30),r(9,18),r(2,4),r(.2,.5));
+const sun=sprite(soft('rgba(255,225,160,1)'),0,18,-55,20,20,1);
+const size=()=>{R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()};size();addEventListener('resize',size);
+const look={'🧍':[0,2,2,13,'#16264f'],'🚌':[0,2,2,14,'#101a44'],'🍳':[36,2,-2,15,'#f0a070'],'🛻':[20,2,1,15,'#8cc4ee'],'🏕️':[40,2,-3,16,'#5fb0e8'],'🌄':[60,6,-20,24,'#e8825a'],'🔥':[40,1.5,0,9,'#0b1030'],'☁️':[58,7,-25,28,'#f2a98c'],'🛶':[80,1,4,11,'#4fa8e0'],'🍊':[46,2,-2,13,'#e9a25c'],'✨':[40,2,0,12,'#0b1030'],'🧳':[40,2,-2,15,'#8cc4ee']};
+const view=document.createElement('button');view.id='back';view.textContent='✖ বন্ধ করুন';view.hidden=true;document.body.append(view);
+let shot=null;const close=()=>{shot=null;view.hidden=true;document.body.classList.remove('viz')};view.onclick=close;addEventListener('keydown',e=>e.key=='Escape'&&close());
+list.addEventListener('click',e=>{const st=e.target.closest('.stop');if(!st||e.target.closest('em'))return;const a=st.querySelector('.see');const icon=a.parentNode.querySelector('i').textContent;shot={v:look[icon],el:st,icon,name:a.parentNode.querySelector('b').textContent};view.textContent='✖ '+shot.name;view.hidden=false;document.body.classList.add('viz')});
+const G=()=>{const g=new THREE.Group();g.position.set(40,0,6);g.visible=false;S.add(g);return g},cols=[0x2d6cdf,0xd1495b,0xe0a100,0x2a9d5b,0x8e5bd0,0xe76f51];
+const ring=(g,rad)=>cols.map((col,i)=>{const a=i/6*Math.PI*2;return person(Math.cos(a)*rad,0,Math.sin(a)*rad*.6,col,g)});
+const food=G(),bbq=G(),party=G(),market=G();
+M(Y(1.5,1.5,.12,24),wood,0,.8,0,food);M(Y(.15,.15,.8),tm,0,.4,0,food);
+const dishes=[0,1,2,3,4,5].map(i=>{const a=i/6*Math.PI*2,x=Math.cos(a),z=Math.sin(a);M(Y(.28,.22,.06),0xf5f5f5,x,.9,z,food);return M(new THREE.SphereGeometry(.17,10,8),0xfff3d6,x,.96,z,food)});ring(food,2);
+M(B(2,.5,.8),0x22252a,0,.9,0,bbq);[-.8,.8].forEach(x=>M(B(.1,.8,.6),0x22252a,x,.4,0,bbq));
+for(let i=0;i<7;i++)M(Y(.07,.07,.7,8),0x8a3b1a,-.75+i*.25,1.2,0,bbq).rotation.x=Math.PI/2;
+const coal=M(B(1.8,.08,.6),mat(0xff5a14,{emissive:0xff3300}),0,1.17,0,bbq);
+const smoke=[0,1,2,3,4,5,6,7].map(()=>{const p=sprite(mist,0,0,0,.8,.8,.35);bbq.add(p);return p});ring(bbq,2.3);
+const dancers=ring(party,1.9);M(B(.6,1,.5),0x15171c,-3,.5,0,party);M(B(.6,1,.5),0x15171c,3,.5,0,party);
+const guitar=new THREE.Group();party.add(guitar);M(Y(.4,.4,.15),0xc8782a,0,1,.9,guitar).rotation.x=Math.PI/2;M(B(.9,.1,.08),wood,.65,1.1,.9,guitar);
+const notes=[0,1,2,3,4,5].map(()=>{const v=document.createElement('canvas');v.width=v.height=64;const g=v.getContext('2d');g.font='52px sans-serif';g.fillStyle='#ffd34d';g.fillText('♫',10,50);const p=sprite(new THREE.CanvasTexture(v),0,0,0,.7,.7,1);party.add(p);return p});
+M(B(4,.9,1.4),wood,0,.45,0,market);M(roof,tin,0,2.6,0,market).scale.set(1.1,.6,.55);[-1.9,1.9].forEach(x=>M(Y(.08,.08,2.6,8),tm,x,1.3,0,market));
+for(let i=0;i<24;i++)M(new THREE.SphereGeometry(.2,10,8),0xff8c1a,-1.6+(i%8)*.46,1.05,-.4+(i/8|0)*.4,market);person(0,0,-1.1,0x555555,market);
+const bbqV=[40,1,6,9],V={'🧍':[0,1.5,3.5,12,'#2a3a6e'],'🚌':[0,2,2,14,'#101a44'],'🍳':[...bbqV,'#f4b183'],'🛻':[24,2,2,14,'#8cc4ee'],'🏕️':[40,1,4,12,''],'🍛':[...bbqV,'#5fb0e8'],'🌄':[60,6,-20,24,'#e8825a'],'🔥':[...bbqV,'#0b1030'],'🎸':[...bbqV,'#1a0f3a'],'☁️':[58,7,-25,28,'#f2a98c'],'🥞':[...bbqV,'#f4b183'],'🛶':[80,1,4,12,'#4fa8e0'],'🍲':[...bbqV,'#5fb0e8'],'🍊':[...bbqV,'#e9a25c'],'✨':[40,1,0,10,'#0b1030'],'🧳':[40,1,6,10,'#8cc4ee'],'🛺':[160,1.5,0,13,''],'🏠':[120,2,2,15,'#e9a25c']};
+const rick=[0,1,2].map(n=>{const g=new THREE.Group();S.add(g);
+const wh=(x,z)=>{const w=M(new THREE.TorusGeometry(.6,.06,8,28),0x161616,x,.65,z,g);for(let i=0;i<4;i++)M(B(1.15,.025,.025),0xbbbbbb,0,0,0,w).rotation.z=i*.785;return w};
+g.w=[wh(-.8,.6),wh(-.8,-.6),wh(1.2,0)];M(B(1.3,.15,1.1),[0xd1495b,0x2d6cdf,0x2a9d5b][n],-.7,1,0,g);M(B(2,.08,.08),0x222222,.2,.8,0,g);
+M(new THREE.CylinderGeometry(.75,.75,1.1,16,1,true,0,Math.PI),mat([0xe0a100,0xd1495b,0x2d6cdf][n],{side:THREE.DoubleSide}),-.9,1.8,0,g).rotation.x=Math.PI/2;
+person(-.7,.7,0,cols[n*2],g);person(.45,.55,0,0xf0f0f0,g);return g});
+const home=new THREE.Group();home.position.set(160,0,-4);S.add(home);
+[[-7,0xd9b38c],[0,0x9fc5a8],[7,0xc9a0b8]].forEach(([x,col],n)=>{const hh=4+n%2*2;M(B(5,hh,3),col,x,hh/2,0,home);for(let i=0;i<6;i++)M(B(.8,.8,.1),mat(0xffd98a,{emissive:0x996611}),x-1.4+(i%3)*1.4,1.5+(i/3|0)*1.6,1.56,home)});
+const counter=new THREE.Group();counter.position.set(-6,0,-1);S.add(counter);M(B(4,2.2,1.6),0x2d6cdf,0,1.1,0,counter);M(B(4.6,.25,2.2),0xe0a100,0,2.5,0,counter);M(B(2.4,.8,.1),0x10202e,0,1.4,.82,counter);
+const lv=document.createElement('canvas');lv.width=256;lv.height=64;const lg=lv.getContext('2d');lg.fillStyle='#fff';lg.fillRect(0,0,256,64);lg.fillStyle='#17324d';lg.font='bold 36px sans-serif';lg.textAlign='center';lg.fillText('গাবতলী',128,45);M(B(3,.75,.1),mat(0xffffff,{map:new THREE.CanvasTexture(lv)}),0,3,.8,counter);
+const hotel=new THREE.Group();hotel.position.set(-30,0,3);S.add(hotel);M(B(6,2.6,1),0xd9b38c,0,1.3,0,hotel);M(B(6.8,.2,2.6),tin,0,2.8,.7,hotel).rotation.x=.18;
+const luggage=G();for(let i=0;i<6;i++){M(B(.6,.8,.4),cols[i],-2+i*.8,.4,.8,luggage);M(new THREE.TorusGeometry(.18,.04,6,12),0x222222,-2+i*.8,.88,.8,luggage)}
+const walkers=cols.map(col=>person(0,0,0,col,luggage));
+const deck=new THREE.Group();deck.position.set(60,0,-2);S.add(deck);M(B(8,.4,3),wood,0,.6,0,deck);for(let i=0;i<9;i++)M(B(.12,1,.12),wood,-4+i,1.3,1.4,deck);M(B(8.1,.12,.12),wood,0,1.8,1.4,deck);cols.forEach((col,i)=>person(-2.5+i,.8,0,col,deck));
+const sp=[];for(let i=0;i<600;i++)sp.push(r(-80,240),r(8,50),r(-90,-70));const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.Float32BufferAttribute(sp,3));
+const stars=new THREE.Points(sg,new THREE.PointsMaterial({color:0xffffff,size:.45,fog:false}));S.add(stars);
+const moon=sprite(soft('rgba(235,242,255,1)'),0,14,-55,9,9,1);
+const HR=[19,20.5,22,7,9,11,14,16.5,20,22,6,8,11,14,16.5,20,8,10,12,14];
+const skyAt=hr=>hr<5||hr>=19?'#0b1030':hr<7?'#f2a98c':hr<10?'#a9d4f0':hr<15?'#58aee8':hr<17.5?'#e8905a':'#6a4a8a';
+const stops=[...document.querySelectorAll('.stop')],cl=v=>Math.max(0,Math.min(1,v));
+let last=0,px=0,cx=0,cy=2,cz=0,cd=14,pc=0;const sky=new THREE.Color();
+(function loop(ms=0){const t=ms/1000,dt=Math.min(.05,(ms-last)/1000);last=ms;const k=1-Math.exp(-dt*5),line=innerHeight*.55;
+let act=null,top=0;for(const e of stops){const y=e.parentNode.getBoundingClientRect().top;if(y<line){act=e;top=y}}
+if(act&&act.parentNode.getBoundingClientRect().bottom<0)act=null;
+const icon=shot?shot.icon:act?act.querySelector('i').textContent:'🧍';pc+=((shot?(t*.15)%1:act?cl((line-top)/(innerHeight*1.5)):0)-pc)*k;
+const card=shot?shot.el:act,n=card?stops.indexOf(card):0,hr=HR[n],v=V[icon].slice();
+const chak=n==3||n==18,laz=n==13;if(chak){v[0]=-30;v[2]=4}v[4]=skyAt(hr);cx+=(v[0]-cx)*k;cy+=(v[1]-cy)*k;cz+=(v[2]-cz)*k;cd+=(v[3]-cd)*k;S.background.lerp(sky.set(v[4]),k);S.fog.color.copy(S.background);
+const night=S.background.r<.1;hemi.intensity=night?.45:.75;L.intensity=night?.35:1;L.position.set(cx+8,14,10);L.target.position.set(cx,0,0);
+C.position.set(cx+(shot?Math.sin(t*.3)*cd*.25:0),cy+cd*.3,cz+cd*(C.aspect<1?1.5:1));C.lookAt(cx,cy,cz);
+if(shot)C.clearViewOffset();else C.setViewOffset(innerWidth,innerHeight,0,innerHeight*.2,innerWidth,innerHeight);
+food.visible='🍳🍛🥞🍲'.includes(icon);food.position.x=chak?-30:laz?44:40;market.visible=icon=='🍊'||laz;hotel.visible=chak;
+counter.visible=icon=='🧍';home.visible=icon=='🛺';deck.visible=icon=='🌄'||icon=='☁️';luggage.visible=icon=='🏕️'||icon=='🧳';
+walkers.forEach((q,i)=>{const u=cl(pc*1.6-i*.1),d=icon=='🧳'?1-u:u;q.position.set(-2+i*.8,Math.abs(Math.sin(u*20))*.1,3-d*3.5)});
+rick.forEach((g,i)=>{g.visible=icon=='🛺';const x=150+pc*13+i*3.5+(shot?Math.sin(t)*1:0);g.w.forEach(w=>w.rotation.z=-x/.6);g.position.set(x,0,2+i*.3)});bbq.visible=icon=='🔥';party.visible=icon=='🎸';
+dishes.forEach(d=>d.material.color.set(icon=='🍛'||icon=='🍲'?0xffffff:0xd99a3d));
+coal.material.emissiveIntensity=.6+Math.sin(t*9)*.4;smoke.forEach((p,i)=>{const u=(t*.35+i/8)%1;p.position.set(Math.sin(i+t)*.4,1.3+u*3,0);p.material.opacity=.45*(1-u)});
+dancers.forEach((q,i)=>{q.position.y=Math.abs(Math.sin(t*5+i))*.45;q.rotation.z=Math.sin(t*4+i*2)*.25});
+notes.forEach((p,i)=>{const u=(t*.3+i/6)%1;p.position.set(-2.5+i,1.5+u*2.5,0);p.material.opacity=1-u});
+const bx=icon=='🧍'?0:icon=='🚌'?pc*14:icon=='🛻'?16+pc*14:icon=='🏠'?128-pc*14:-60,back=icon=='🏠';
+bus.position.set(bx,0,2);bus.rotation.y=back?Math.PI:0;wheels.forEach(w=>w.rotation.z-=cl(Math.abs(bx-px))*(bx>px?1:-1)*(back?-1.8:1.8));px=bx;
+crowd.forEach((q,i)=>{const u=cl(pc*7-i),sx=-4+i*.9;q.visible=icon=='🧍'&&u<1;q.position.set(sx+(2.2-sx)*u,Math.abs(Math.sin(u*25))*.12,4.8-1.6*u)});
+boat.position.set(74+(shot?Math.sin(t*.4)*4+6:pc*12),.25+Math.sin(t*2)*.07,4.4);boat.rotation.z=Math.sin(t*1.5)*.03;
+flames.forEach((o,i)=>o.scale.y=1+Math.sin(t*12+i*2)*.2);fl.intensity=night?2+Math.sin(t*15)*.3:.5;
+const dark=hr<5||hr>=19;stars.visible=dark;moon.visible=dark;sun.visible=!dark;
+moon.position.set(cx+9,15,-55);sun.position.set(cx+(hr-12)*2.4,17-Math.abs(hr-12)*1.6,-55);
+const q=wg.attributes.position;for(let i=0;i<q.count;i++)q.setY(i,Math.sin(q.getX(i)*1.4+t*2)*.07+Math.cos(q.getZ(i)*2.2+t*1.6)*.05);q.needsUpdate=true;
+R.render(S,C);requestAnimationFrame(loop)})();
+}catch(e){c.style.display='none';cd.textContent='এই ব্রাউজারে 3D চালু হয়নি। Chrome-এ খুলুন।'}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// এখানে আপনার Supabase তথ্য বসান
+const SUPABASE_URL='', SUPABASE_KEY='';
+let db=null,name='';
+try{name=localStorage.getItem('mname')||''}catch(e){}
+nm.value=name;nm.onchange=()=>{name=nm.value.trim();try{localStorage.setItem('mname',name)}catch(e){}};
+async function load(){const{data,error}=await db.from('marks').select();if(error){net.textContent='সংযোগ হয়নি: '+error.message;return}
+document.querySelectorAll('.stop').forEach(el=>{const n=data.filter(d=>d.stop_id===el.dataset.k).map(d=>d.name);el.querySelector('.who').textContent=n.length?'👥 '+n.join(', '):''})}
+async function share(k,on){if(!db)return;if(!name){net.textContent='অন্যদের দেখাতে আগে নাম লিখুন।';return}
+const q=on?db.from('marks').upsert({stop_id:k,name}):db.from('marks').delete().match({stop_id:k,name});const{error}=await q;net.textContent=error?'সেভ হয়নি: '+error.message:'';load()}
+if(SUPABASE_URL&&window.supabase){db=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);load();setInterval(load,15000)}else net.textContent='Supabase যুক্ত না করা পর্যন্ত টিক শুধু এই ডিভাইসে থাকবে।';
+</script>
+</body>
+</html>
